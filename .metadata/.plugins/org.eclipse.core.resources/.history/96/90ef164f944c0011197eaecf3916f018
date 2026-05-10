@@ -1,0 +1,11 @@
+package first;
+import mpi.*;
+
+public class MPI {
+  
+	public static void main(String[] args)throws Exception{
+		
+	  
+	   
+	}
+}
